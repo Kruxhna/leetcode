@@ -80,7 +80,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [x] [Diameter of Binary Tree](./Python/Easy/543. Diameter of Binary Tree/)
 - [x] [Balanced Binary Tree](./Python/Easy/110. Balanced Binary Tree/)
 - [ ] Lowest Common Ancestor of a Binary Tree
-- [x] [Same Tree](./Python/Easy/Same Tree/)
+- [x] [Same Tree](./Python/Easy/100. Same Tree/)
 - [ ] Binary Tree Zigzag Level Order Traversal
 - [ ] Binary Tree Maximum Path Sum
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal
