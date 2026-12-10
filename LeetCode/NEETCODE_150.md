@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 6 / 150 (4.0%)
+- **Completed:** 7 / 150 (4.7%)
 
 ---
 
@@ -72,7 +72,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Diameter of Binary Tree](./Python/Easy/543. Diameter of Binary Tree/)
 - [x] [Balanced Binary Tree](./Python/Easy/110. Balanced Binary Tree/)
 - [x] [Same Tree](./Python/Easy/100. Same Tree/)
-- [ ] Subtree of Another Tree
+- [x] [Subtree of Another Tree](./Python/Easy/Subtree of Another Tree/)
 - [ ] Lowest Common Ancestor of a Binary Search Tree
 - [ ] Binary Tree Level Order Traversal
 - [ ] Binary Tree Right Side View
