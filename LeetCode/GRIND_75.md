@@ -91,7 +91,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Binary Tree Maximum Path Sum
 - [ ] Binary Tree Level Order Traversal
 - [ ] Serialize and Deserialize Binary Tree
-- [x] [Subtree of Another Tree](./Python/Easy/Subtree of Another Tree/)
+- [x] [Subtree of Another Tree](./Python/Easy/572. Subtree of Another Tree/)
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal
 - [ ] Validate Binary Search Tree
 - [ ] Kth Smallest Element in a BST
