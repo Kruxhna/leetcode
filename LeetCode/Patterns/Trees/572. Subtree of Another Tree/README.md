@@ -8,8 +8,8 @@
 Tree, Depth-First Search, String Matching, Binary Tree, Hash Function
 
 ### 🚀 Performance
-- **Runtime:** 197 ms
-- **Memory:** 21.8 MB
+- **Runtime:** N/A
+- **Memory:** N/A
 
 ---
 
