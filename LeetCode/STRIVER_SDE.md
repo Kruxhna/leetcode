@@ -78,7 +78,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Binary Tree Level Order Traversal
 - [x] [Maximum Depth of Binary Tree](./Python/Easy/104. Maximum Depth of Binary Tree/)
 - [x] [Diameter of Binary Tree](./Python/Easy/543. Diameter of Binary Tree/)
-- [x] [Balanced Binary Tree](./Python/Easy/Balanced Binary Tree/)
+- [x] [Balanced Binary Tree](./Python/Easy/110. Balanced Binary Tree/)
 - [ ] Lowest Common Ancestor of a Binary Tree
 - [ ] Same Tree
 - [ ] Binary Tree Zigzag Level Order Traversal
