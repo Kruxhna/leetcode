@@ -8,8 +8,8 @@
 Tree, Depth-First Search, Breadth-First Search, Binary Tree
 
 ### 🚀 Performance
-- **Runtime:** 1 ms
-- **Memory:** 19.4 MB
+- **Runtime:** 0 ms
+- **Memory:** 19.1 MB
 
 ---
 

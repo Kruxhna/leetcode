@@ -7,17 +7,21 @@
 class Solution:
     def rightSideView(self, root: TreeNode | None) -> list[int]:
         res = []
+        q = deque([root])
 
-        def dfs(node,depth) :
-            if not node :
-                return None
-            
-            if depth == len(res) :
-                res.append(node.val)
+        while q :
 
-            dfs(node.right,depth+1)
-            dfs(node.left,depth+1)
+            rightv = None
+            lq = len(q)
 
-        dfs(root,0)
+            for i in range(lq) :
+                node = q.popleft()
+
+                if node :
+                    rightv = node
+                    q.append(node.left)
+                    q.append(node.right)
+            if rightv :
+                res.append(rightv.val)
 
         return res
