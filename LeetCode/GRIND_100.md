@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 5 / 100 (5.0%)
+- **Completed:** 6 / 100 (6.0%)
 
 ---
 
@@ -61,7 +61,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Maximum Depth of Binary Tree](./Python/Easy/104. Maximum Depth of Binary Tree/)
 - [x] [Diameter of Binary Tree](./Python/Easy/543. Diameter of Binary Tree/)
 - [ ] Binary Tree Inorder Traversal
-- [ ] Binary Tree Level Order Traversal
+- [x] [Binary Tree Level Order Traversal](./Python/Medium/Binary Tree Level Order Traversal/)
 - [ ] Convert Sorted Array to Binary Search Tree
 - [ ] Validate Binary Search Tree
 - [ ] Lowest Common Ancestor of a Binary Tree
