@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 69 / 150 (46.0%)
+- **Completed:** 70 / 150 (46.7%)
 
 ---
 
@@ -75,7 +75,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Subtree of Another Tree](./Python/Easy/572. Subtree of Another Tree/)
 - [x] [Lowest Common Ancestor of a Binary Search Tree](./Python/Medium/235. Lowest Common Ancestor of a Binary Search Tree/)
 - [x] [Binary Tree Level Order Traversal](./Python/Medium/102. Binary Tree Level Order Traversal/)
-- [ ] Binary Tree Right Side View
+- [x] [Binary Tree Right Side View](./Python/Medium/Binary Tree Right Side View/)
 - [ ] Count Good Nodes in Binary Tree
 - [ ] Validate Binary Search Tree
 - [ ] Kth Smallest Element in a BST
