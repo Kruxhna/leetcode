@@ -77,7 +77,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Binary Tree Level Order Traversal](./Python/Medium/102. Binary Tree Level Order Traversal/)
 - [x] [Binary Tree Right Side View](./Python/Medium/199. Binary Tree Right Side View/)
 - [x] [Count Good Nodes in Binary Tree](./Python/Medium/1544. Count Good Nodes in Binary Tree/)
-- [x] [Validate Binary Search Tree](./Python/Medium/Validate Binary Search Tree/)
+- [x] [Validate Binary Search Tree](./Python/Medium/98. Validate Binary Search Tree/)
 - [ ] Kth Smallest Element in a BST
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal
 - [ ] Binary Tree Maximum Path Sum
