@@ -17,9 +17,10 @@ class Solution:
             if not (left < node.val < right) :
                 return False
 
-            if node.left :
-                q.append((node.left,float('-inf'),node.val))
-            if node.right :
-                q.append((node.right,node.val,float('inf')))
+            if node.left:
+                q.append((node.left, left, node.val))
+                
+            if node.right:
+                q.append((node.right, node.val, right))
 
         return True 
