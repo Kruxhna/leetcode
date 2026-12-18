@@ -94,7 +94,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Subtree of Another Tree](./Python/Easy/572. Subtree of Another Tree/)
 - [ ] Construct Binary Tree from Preorder and Inorder Traversal
 - [x] [Validate Binary Search Tree](./Python/Medium/98. Validate Binary Search Tree/)
-- [x] [Kth Smallest Element in a BST](./Python/Medium/Kth Smallest Element in a BST/)
+- [x] [Kth Smallest Element in a BST](./Python/Medium/230. Kth Smallest Element in a BST/)
 - [x] [Lowest Common Ancestor of a Binary Search Tree](./Python/Medium/235. Lowest Common Ancestor of a Binary Search Tree/)
 - [ ] Implement Trie (Prefix Tree)
 - [ ] Design Add and Search Words Data Structure
