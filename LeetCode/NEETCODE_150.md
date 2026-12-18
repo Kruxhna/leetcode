@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 73 / 150 (48.7%)
+- **Completed:** 74 / 150 (49.3%)
 
 ---
 
@@ -79,7 +79,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Count Good Nodes in Binary Tree](./Python/Medium/1544. Count Good Nodes in Binary Tree/)
 - [x] [Validate Binary Search Tree](./Python/Medium/98. Validate Binary Search Tree/)
 - [x] [Kth Smallest Element in a BST](./Python/Medium/230. Kth Smallest Element in a BST/)
-- [ ] Construct Binary Tree from Preorder and Inorder Traversal
+- [x] [Construct Binary Tree from Preorder and Inorder Traversal](./Python/Medium/Construct Binary Tree from Preorder and Inorder Traversal/)
 - [ ] Binary Tree Maximum Path Sum
 - [ ] Serialize and Deserialize Binary Tree
 
