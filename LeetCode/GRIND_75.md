@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 11 / 75 (14.7%)
+- **Completed:** 12 / 75 (16.0%)
 
 ---
 
@@ -90,7 +90,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [x] [Invert Binary Tree](./Python/Easy/226. Invert Binary Tree/)
 - [x] [Binary Tree Maximum Path Sum](./Python/Hard/124. Binary Tree Maximum Path Sum/)
 - [x] [Binary Tree Level Order Traversal](./Python/Medium/102. Binary Tree Level Order Traversal/)
-- [ ] Serialize and Deserialize Binary Tree
+- [x] [Serialize and Deserialize Binary Tree](./Python/Hard/Serialize and Deserialize Binary Tree/)
 - [x] [Subtree of Another Tree](./Python/Easy/572. Subtree of Another Tree/)
 - [x] [Construct Binary Tree from Preorder and Inorder Traversal](./Python/Medium/105. Construct Binary Tree from Preorder and Inorder Traversal/)
 - [x] [Validate Binary Search Tree](./Python/Medium/98. Validate Binary Search Tree/)
