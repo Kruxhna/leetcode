@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 10 / 76 (13.2%)
+- **Completed:** 11 / 76 (14.5%)
 
 ---
 
@@ -82,7 +82,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Lowest Common Ancestor of a Binary Tree
 - [x] [Same Tree](./Python/Easy/100. Same Tree/)
 - [ ] Binary Tree Zigzag Level Order Traversal
-- [ ] Binary Tree Maximum Path Sum
+- [x] [Binary Tree Maximum Path Sum](./Python/Hard/Binary Tree Maximum Path Sum/)
 - [x] [Construct Binary Tree from Preorder and Inorder Traversal](./Python/Medium/105. Construct Binary Tree from Preorder and Inorder Traversal/)
 - [ ] Symmetric Tree
 - [x] [Validate Binary Search Tree](./Python/Medium/98. Validate Binary Search Tree/)
