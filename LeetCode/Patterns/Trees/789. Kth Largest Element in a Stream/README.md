@@ -8,8 +8,8 @@
 Tree, Design, Binary Search Tree, Heap (Priority Queue), Binary Tree, Data Stream
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 34 ms
+- **Memory:** 25.5 MB
 
 ---
 
