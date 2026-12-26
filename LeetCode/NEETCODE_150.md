@@ -91,7 +91,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 ### 📂 Heap / Priority Queue
 - [x] [Kth Largest Element in a Stream](./Python/Easy/789. Kth Largest Element in a Stream/)
 - [x] [Last Stone Weight](./Python/Easy/1127. Last Stone Weight/)
-- [x] [K Closest Points to Origin](./Python/Medium/K Closest Points to Origin/)
+- [x] [K Closest Points to Origin](./Python/Medium/1014. K Closest Points to Origin/)
 - [ ] Kth Largest Element in an Array
 - [ ] Task Scheduler
 - [ ] Design Twitter
