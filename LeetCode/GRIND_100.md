@@ -110,7 +110,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [ ] Min Stack
 - [ ] Daily Temperatures
 - [ ] Top K Frequent Elements
-- [x] [Find Median from Data Stream](./Python/Hard/Find Median from Data Stream/)
+- [x] [Find Median from Data Stream](./Python/Hard/295. Find Median from Data Stream/)
 - [ ] Kth Largest Element in an Array
 - [ ] Task Scheduler
 

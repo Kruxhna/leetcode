@@ -15,7 +15,7 @@ class MedianFinder:
 
         if len(self.minh) > len(self.maxh) + 1 :
             val = heapq.heappop(self.minh)
-            heapq.heappush(self.maxh,val)
+            heapq.heappush(self.maxh,-1*val)
 
     def findMedian(self) -> float:
         if len(self.maxh) > len(self.minh) :

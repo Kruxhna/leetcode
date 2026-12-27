@@ -95,7 +95,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Kth Largest Element in an Array
 - [ ] Task Scheduler
 - [ ] Design Twitter
-- [x] [Find Median from Data Stream](./Python/Hard/Find Median from Data Stream/)
+- [x] [Find Median from Data Stream](./Python/Hard/295. Find Median from Data Stream/)
 
 ### 📂 Backtracking
 - [x] Subsets
