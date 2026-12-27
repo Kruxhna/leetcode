@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 79 / 150 (52.7%)
+- **Completed:** 80 / 150 (53.3%)
 
 ---
 
@@ -95,7 +95,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [ ] Kth Largest Element in an Array
 - [ ] Task Scheduler
 - [ ] Design Twitter
-- [ ] Find Median from Data Stream
+- [x] [Find Median from Data Stream](./Python/Hard/Find Median from Data Stream/)
 
 ### 📂 Backtracking
 - [x] Subsets
