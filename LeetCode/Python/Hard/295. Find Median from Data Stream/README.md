@@ -8,8 +8,8 @@
 Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 292 ms
+- **Memory:** 41.8 MB
 
 ---
 
